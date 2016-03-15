@@ -1,1 +1,2 @@
-Placeholders
+Gameplay Details:
+
