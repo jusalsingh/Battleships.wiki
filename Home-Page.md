@@ -4,14 +4,18 @@ in the success of any software solution. Game development teams often use
 a game design document to help capture some of these details. Design
 documents also need to change over time to be current and useful. In our
 teams we will create a game design document using GitHub wiki pages.
-Purpose: To create a game design document using a collaborative format
+
+**Purpose:** To create a game design document using a collaborative format
 of a wiki.
 Tasks: As a team, create a game design document using GitHub wiki
 pages.
-Time: This task should be starting in your lab class and demonstrated
+
+**Time:** This task should be starting in your lab class and demonstrated
 via doubtfire when done.
-Resources: Your tutor, your team members and the lab class.
-See:
+
+**Resources:** Your tutor, your team members and the lab class.
+
+**See:**
 - https://help.github.com/articles/about-github-wikis/
 - https://guides.github.com/features/wikis/
 - https://en.wikipedia.org/wiki/Game_design_document
@@ -19,14 +23,18 @@ See:
 - http://seriousgamesnet.eu/assets/view/238
 - https://en.wikipedia.org/wiki/Battleship_%28game%29
 - https://en.wikipedia.org/wiki/Battleship_%281993_video_game%29
-Feedback: Your tutor will give you feedback on the document your team
+
+**Feedback:** Your tutor will give you feedback on the document your team
 creates and your activity. Your individual contribution evidence
 will be documented and submitted to Doubtfire.
-Pass	Task	3.1 Submission	Details	and	Assessment	Criteria
+
+**Pass	Task	3.1 Submission	Details	and	Assessment	Criteria**
 You should create a personal (unique) document with an image of your
 individual contribution to the work, as well as the wiki change log showing
 your chagnes. Also include the location of your github wiki.
-Instructions
+
+**Instructions**
+
 The game we will use as an example is a classic turn-based strategy game
 called Battle Ships. There are many variations of this game, so your will need
 to select the appropriate details to capture in your game design document.
