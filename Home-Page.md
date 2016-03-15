@@ -40,12 +40,14 @@ called Battle Ships. There are many variations of this game, so your will need
 to select the appropriate details to capture in your game design document.
 The exact document structure is up to your team, and the pages you create
 as a result are also up to your team.
-Faculty of Science, Engineering and Technology Pass Task 3.1
+
 Since you may only get the chance to start this document in the class, and
 not finish it, consider using slack to discuss and finish the document later.
 Your document may contain text, images and diagrams, be keep this to a
 basic level.
+
 Here is a basic table of contents for sections your document can have.
+
 1. Team and Title Details
 Note who is in your team and the title of the game.
 2. Overview of the gameplay.
@@ -63,7 +65,9 @@ player move, what is a legal move, and so on.
 6. Assets:
 List (no need for graphics in this basic document) what assets, in this case images
 and audio files are needed.
-Steps:
+
+**Steps:**
+
 1. As a team, review the game design document template details above
 and understand what you need in each section.
 Tip: See gamesutra article or other online resources.
