@@ -1,1 +1,1 @@
-Placeholder
+Battleships is played between two entities. The game was traditionally played on a 10x10 board. The users' position their battleships on the board and the objective of the game is destroy the battleships of the opposing team by guessing the grid of their opponents battleships. The first person to destroy the opposing team battleships is declared the winner.  
