@@ -1,1 +1,1 @@
-Placeholder
+The user will be required to see images battleships still in play and in the event of battleship being attacked a sound file will be played. However the sound file to played during the destruction of a battleship will be different to the one where the battleship is attacked.
