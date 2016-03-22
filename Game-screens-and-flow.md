@@ -1,6 +1,7 @@
 #General game flow overview
 The game starts up with a splash screen, and then it lands the user into the main menu.
 From the main menu, the user can select from several different options.
+
 1.  Options
 2.  New Game
 3.  View high scores
