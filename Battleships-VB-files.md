@@ -14,25 +14,25 @@ GameState.vb- This file defines the different which indicates what part of the g
 
 HighScoreController.vb- Keeps track of the scores of the player by ranking from the highest to the lowest score. It also keeps a recored of the name of the player.
 
-MenuController.vb-
+MenuController.vb- Draws the menu and looks after users' interaction with the menu.
 
-UtilityFunctions.vb-
+UtilityFunctions.vb- Includes method which reacts to the mouse.
 
-AIHardPlayer.vb-
+AIHardPlayer.vb- Sets the AI player difficulty to hard in the game.
 
-AIMediumPlayer.vb-
+AIMediumPlayer.vb- Sets the AI player difficulty to medium in the game.
 
-AIOption.vb-
+AIOption.vb- Defines the AI difficulty options as easy, medium and hard.
 
-AIPlayer.vb-
+AIPlayer.vb- Defines AI player's characteristics such as to deploy ships and attack the human player's ships.
 
-AttackResult.vb-
+AttackResult.vb- Determines the result of an attack such as whether the attack was a hit or miss.
 
-BattleShipsGame.vb-
+BattleShipsGame.vb- Deploys the two players to the game and allows them take turns in attacking each other and look if one of the two players have lost.
 
-Direction.vb-
+Direction.vb- Defines which way the ship is pointing towards.
 
-ISeaGrid.vb-
+ISeaGrid.vb- Shows the grids where the player sees any previous attacks previously made and the grids which had a successful attack. 
 
 Player.vb-
 
