@@ -2,11 +2,11 @@ DeploymentController.vb- This file helps the player set up the ships on the boar
 
 DiscoveryController.vb- This file enables the user to attack the ships and draw the attack sequence. it also allows the user to enter the game menu which can also pause the game. 
 
-EndingGameController.vb-
+EndingGameController.vb- This file takes the player through the end sequence of the game where the player is either declared the winner or the loser.
 
-GameController.vb-
+GameController.vb- This file controls the game by using different modules and putting them together to run the game. I also looks for the user's inputs and keep track of the current state of the game.
 
-GameLogic.vb-
+GameLogic.vb- This is the file from where the game starts the game from.
 
 GameResources.vb-
 
