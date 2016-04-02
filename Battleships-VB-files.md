@@ -1,9 +1,15 @@
-DeploymentController.vb-
-DiscoveryController.vb-
+DeploymentController.vb- This file helps the player set up the ships on the board by responding a list of commands.
+
+DiscoveryController.vb- This file enables the user to attack the ships and draw the attack sequence. it also allows the user to enter the game menu which can also pause the game. 
+
 EndingGameController.vb-
+
 GameController.vb-
+
 GameLogic.vb-
+
 GameResources.vb-
+
 GameState.vb-
 HighScoreController.vb-
 MenuController.vb-
