@@ -8,11 +8,11 @@ GameController.vb- This file controls the game by using different modules and pu
 
 GameLogic.vb- This is the file from where the game starts the game from.
 
-GameResources.vb-
+GameResources.vb- This file includes the resources used in the game such as font types, sound tracks and images.
 
-GameState.vb-
+GameState.vb- This file defines the different which indicates what part of the game the user is at.
 
-HighScoreController.vb-
+HighScoreController.vb- Keeps track of the scores of the player by ranking from the highest to the lowest score. It also keeps a recored of the name of the player.
 
 MenuController.vb-
 
