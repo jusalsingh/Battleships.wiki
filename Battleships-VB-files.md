@@ -46,6 +46,6 @@ Ship.vb- Defines the type of ship with reference to its name, location, size, th
 
 ShipName.vb- Defines the different types of ships and the number of grids it takes up.
 
-Tile.vb-
+Tile.vb-Defines tile's characteristics as having a location and knows if it has been shot.
 
-TileView.vb-
+TileView.vb- Defines the different ways the tile can be viewed as for example masking a ship or previously been attacked but missing to hit the ship.
