@@ -34,17 +34,17 @@ Direction.vb- Defines which way the ship is pointing towards.
 
 ISeaGrid.vb- Shows the grids where the player sees any previous attacks previously made and the grids which had a successful attack. 
 
-Player.vb-
+Player.vb- Defines the player's characteristics such as the ships deployed and the number of ships destroyed.
 
-ResultOfAttack.vb-
+ResultOfAttack.vb- The different attack results such as the attack being a hit, miss, ship destroyed, shot already and game over to signal all opponents ships destroyed.
 
-SeaGrid.vb-
+SeaGrid.vb- The grid upon which the ships are deployed has information of the ships killed and remaining ships.
 
-SeaGridAdapter.vb-
+SeaGridAdapter.vb- Changes the grid upon which the ship is placed into sea water and signal if there's been a hit.
 
-Ship.vb-
+Ship.vb- Defines the type of ship with reference to its name, location, size, the number of hits taken and if its still deployed.
 
-ShipName.vb-
+ShipName.vb- Defines the different types of ships and the number of grids it takes up.
 
 Tile.vb-
 
