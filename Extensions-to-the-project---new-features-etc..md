@@ -1,1 +1,2 @@
-#Placeholder for extensions to the project / new features etc.
+1. The end credits can be improved.
+2. 
