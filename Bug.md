@@ -5,3 +5,6 @@ Bug1: cannot start game on custom layout
 Bug2(run)
 Error loading sound effect: Unrecognized music format
 Music not supplied to PlayMusic
+
+Bug3 
+Moving ships on the grid
