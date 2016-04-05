@@ -8,6 +8,22 @@
 
 **GameController.vb:** This whole document has been documented and once the code has been converted there are several lines of commented code that need to be replaced with working functions.
 
+**GameLogic.vb:** Tiny piece of code with everything documented, all code seems to be in place, nothing is required in addition.
+
+**GameResources.vb** About 50% of this document has comments for the functions. Plenty of space for additional documentation next to segments of code.
+
+**GameState.vb:** File includes only one Enumeration with 100% documentation of the code.
+
+**HighScoreController.vb:** Scoring system has code that needs to be placed where the comments are to load the scores. Few other areas of code needed.
+
+**MenuController.vb:** This file is fully documented and seems like, there are some lines that can be repalced with code that are currently commented placeholders, for example filling the rectangle and drawing text. 
+
+**UtilityFunctions.vb:** About 50% of the file is document. The second half of the code has no documentation for the functions and code. Once it is converted, we can then go about seeing what works and needs to be placed where in order to get the program working the way it should.
+
+
+
+
+ 
 
 
 
