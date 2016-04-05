@@ -14,3 +14,6 @@ Score not saved
 
 Bug5
 Cannot change the orientation
+
+Bug6
+Medium difficulty not working
