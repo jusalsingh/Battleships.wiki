@@ -8,3 +8,6 @@ Music not supplied to PlayMusic
 
 Bug3 
 Moving ships on the grid
+
+Bug4
+Score not saved
