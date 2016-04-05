@@ -11,3 +11,6 @@ Moving ships on the grid
 
 Bug4
 Score not saved
+
+Bug5
+Cannot change the orientation
