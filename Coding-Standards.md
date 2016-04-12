@@ -8,3 +8,7 @@
 * Layout Conventions
 * Commenting Conventions
 <https://msdn.microsoft.com/en-us/library/ff926074.aspx>
+
+### Coding standards we may follow:
+At this stage we will follow the Layout conventions which include proper indentation in the code as we edit each files.
+We will also most likely follow the c# commenting conventions.
