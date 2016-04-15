@@ -16,4 +16,7 @@ Bug5
 Cannot change the orientation
 
 Bug6
+Number of shots incremented when clicking on the previously attacked ships.
+
+Bug6
 Medium difficulty not working
