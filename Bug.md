@@ -8,6 +8,7 @@ Music not supplied to PlayMusic
 
 Bug3 
 Moving ships on the grid
+(bug found - line 103 DeploymentController.cs - (mouse.Y - UtilityFunctions.FIELD_TOP) )
 
 Bug4
 Score not saved
